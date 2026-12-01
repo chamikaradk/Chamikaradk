@@ -11,7 +11,7 @@
 
 ### 🔬 About me
 
-I use **multiscale computational modeling and simulation** to investigate the complex assemblies of organic systems and their chemistry. My work spans from chemistry of materials to AI/ML in protein / drug design. I have expertise in simulations including classical and ab-initio molecular dynamics, enhanced sampling, DFT/TDDFT, QM/MM and force-field development, as well as data science techniques including development of large AI/ML modelts to rapidly screen proteins for biothreat detection and user support for X-ray facilities at SLAC.  
+I use **multiscale computational modeling and simulation** to investigate the complex assemblies of organic systems and their chemistry. My work spans from materials chemistry to protein / drug design using computational simulations and AI techniques. I have expertise in classical and ab-initio molecular dynamics + enhanced sampling, DFT/TDDFT, QM/MM and force-field development, as well as data science techniques including development of large AI/ML models for rapid detection of biothreats and user support for X-ray facilities at SLAC.  
 
 
 - 🧪 **Now:** Research Associate at Stanford (SLAC) National Accelerator Laboratory, working on AI/ML for protein characterization and biothreat detection.
