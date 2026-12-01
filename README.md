@@ -11,7 +11,7 @@
 
 ### 🔬 About me
 
-I use **multiscale modeling and simulation** to investigate the assembly of organic systems in the solid state and the resultant chemistry. My work spans computational simulations including classical and ab-initio molecular dynamics, enhanced sampling, DFT/TDDFT, QM/MM and force-field development, plus AI/ML for rapid inferences to aid X-ray diffraction experiments. 
+I use **multiscale modeling and simulation** to investigate the assembly of organic systems in the solid state and the resultant chemistry. My work spans from computational chemistry of materials to AI/ML in protein design. I have expertise in simulations including classical and ab-initio molecular dynamics, enhanced sampling, DFT/TDDFT, QM/MM and force-field development, plus AI/ML using Pytorch to rapidly screen proteins for biothreat detection and user support for X-ray facilities at SLAC.  
 
 - 🧪 **Now:** Postdoctoral Scholar at , studying how organic electro-optic chromophores assemble on electrode surfaces and how that drives their electro-optic activity.
 - ⚡ **Before:** Postdoc at the **University of Arizona** (Brédas group), and **UC Merced** (Isborn & Shi groups) working on polymorphism, crystallization, charge and ion transport, and optical processes in semiconducting systems.
