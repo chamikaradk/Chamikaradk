@@ -2,7 +2,7 @@
 <h3 align="center">Computational chemist · SLAC National Accelerator Laboratory</h3>
 
 <p align="center">
-  <a href="mailto:chamikaradk@gmail.com"><img src="https://img.shields.io/badge/Email-chamikaradk%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:chamidk@stanford.edu"><img src="https://img.shields.io/badge/Email-chamikaradk%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://scholar.google.com/scholar?q=Chamikara+Karunasena"><img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
   <a href="https://youtu.be/WeHPAW7LIto"><img src="https://img.shields.io/badge/YouTube-Research%20Video-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
@@ -11,11 +11,11 @@
 
 ### 🔬 About me
 
-I use **multiscale modeling and simulation** to connect the chemistry of organic molecules and polymers to how they assemble in the solid state and how they perform in devices. My work spans classical and ab-initio molecular dynamics, enhanced sampling, DFT/TDDFT, QM/MM and force-field development, plus some hands-on X-ray morphology work at SLAC.
+I use **multiscale modeling and simulation** to investigate the assembly of organic systems in the solid state and the resultant chemistry. My work spans computational simulations including classical and ab-initio molecular dynamics, enhanced sampling, DFT/TDDFT, QM/MM and force-field development, plus AI/ML for rapid inferences to aid X-ray diffraction experiments. 
 
-- 🧪 **Now:** Postdoctoral Scholar at **UC Merced** (Isborn & Shi groups), studying how organic electro-optic chromophores assemble on electrode surfaces and how that drives their electro-optic activity.
-- ⚡ **Before:** Postdoc at the **University of Arizona** (Brédas group), working on polymorphism, crystallization, charge and ion transport, and optical processes in semiconducting polymers and polymer–electrolyte systems.
-- 🎓 **PhD in Chemistry (Magna Cum Laude), University of Kentucky** (Risko, Anthony & Graham groups), on crystallization mechanisms and structure–property relationships of organic semiconductors.
+- 🧪 **Now:** Postdoctoral Scholar at , studying how organic electro-optic chromophores assemble on electrode surfaces and how that drives their electro-optic activity.
+- ⚡ **Before:** Postdoc at the **University of Arizona** (Brédas group), and **UC Merced** (Isborn & Shi groups) working on polymorphism, crystallization, charge and ion transport, and optical processes in semiconducting systems.
+- 🎓 **PhD in Chemistry (Magna Cum Laude), University of Kentucky** (Risko group), on crystallization mechanisms and structure–property relationships of organic semiconductors.
 - 📄 11 publications (5 first-author) in journals including *Adv. Funct. Mater.*, *Chem. Mater.*, *ACS Materials Lett.* and *J. Phys. Chem. Lett.*
 - 💰 Funded PI on a University of Arizona Innovative Projects in Energy grant to expand computing infrastructure and bring freshmen into energy-related computational research.
 
@@ -83,7 +83,7 @@ I use **multiscale modeling and simulation** to connect the chemistry of organic
 
 - Outstanding Graduate Student Research Award, University of Kentucky (2022)
 - Outstanding Performance Award, PhD Oral Qualifying Exam, University of Kentucky (2019)
-- Certificates in deep learning from Coursera (DeepLearning.AI) and the MolSSI–NVIDIA Deep Learning Institute
+- Deep learning from Coursera (DeepLearning.AI) and the MolSSI–NVIDIA Deep Learning Institute
 
 ---
 
