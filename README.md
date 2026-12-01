@@ -13,8 +13,10 @@
 
 I use **multiscale modeling and simulation** to investigate the assembly of organic systems in the solid state and the resultant chemistry. My work spans from computational chemistry of materials to AI/ML in protein design. I have expertise in simulations including classical and ab-initio molecular dynamics, enhanced sampling, DFT/TDDFT, QM/MM and force-field development, plus AI/ML using Pytorch to rapidly screen proteins for biothreat detection and user support for X-ray facilities at SLAC.  
 
-- 🧪 **Now:** Postdoctoral Scholar at , studying how organic electro-optic chromophores assemble on electrode surfaces and how that drives their electro-optic activity.
-- ⚡ **Before:** Postdoc at the **University of Arizona** (Brédas group), and **UC Merced** (Isborn & Shi groups) working on polymorphism, crystallization, charge and ion transport, and optical processes in semiconducting systems.
+
+- 🧪 **Now:** Research Associate at Stanford (SLAC) National Accelerator Laboratory, working on AI/ML for protein characterization and biothreat detection.
+- 🧪 **Before:** Postdoctoral Scholar at **UC Merced** (Isborn and Shi groups), studying how organic electro-optic chromophores assemble on electrode surfaces and how that drives their electro-optic activity.
+- ⚡ **Before:** Postdoctoral Research Associate at the **University of Arizona** (Brédas group), and **UC Merced** (Isborn & Shi groups) working on polymorphism, crystallization, charge and ion transport, and optical processes in semiconducting systems.
 - 🎓 **PhD in Chemistry (Magna Cum Laude), University of Kentucky** (Risko group), on crystallization mechanisms and structure–property relationships of organic semiconductors.
 - 📄 11 publications (5 first-author) in journals including *Adv. Funct. Mater.*, *Chem. Mater.*, *ACS Materials Lett.* and *J. Phys. Chem. Lett.*
 - 💰 Funded PI on a University of Arizona Innovative Projects in Energy grant to expand computing infrastructure and bring freshmen into energy-related computational research.
