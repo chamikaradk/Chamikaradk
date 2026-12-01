@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm Chamikara Karunasena 👋</h1>
-<h3 align="center">Computational chemist · SLAC National Accelerator Laboratory</h3>
+<h1 align="center">Hi, this is Chamikara Karunasena! </h1>
+<h3 align="center">Computational chemistry · SLAC National Accelerator Laboratory</h3>
 
 <p align="center">
   <a href="mailto:chamidk@stanford.edu"><img src="https://img.shields.io/badge/Email-chamikaradk%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
